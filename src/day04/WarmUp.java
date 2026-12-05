@@ -6,7 +6,17 @@ public class WarmUp {
         System.out.println(factorial(5));
         System.out.println(fibonacci(5));
         System.out.println(isPalindrome("level"));
+        System.out.println(isPrime(1));
     }
+
+    public static boolean isPrime(int n) {
+        if (n < 2) return false;
+        for (int i = 2; i < n; i++) {
+            if (n % i == 0) return false;
+        }
+        return true;
+    }
+
 
     public static int sumOfDigits(int n) {
         int sum = 0;
