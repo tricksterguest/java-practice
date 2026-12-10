@@ -31,6 +31,9 @@ public class WarmUp06 {
     }
 
     public static int fibonacci(int n) {
+        if (n == 0) {
+            return 0;
+        }
         int previous = 0;
         int current = 1;
         for (int i = 1; i < n; i++) {
