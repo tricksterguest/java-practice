@@ -23,7 +23,7 @@ public class Day06Demo {
         user1.setFullName("Изменено имя");
         System.out.println(app1.getInfo());
 
-        Application bad = new Application(1054, null, service1);
-        System.out.println(bad.getInfo());
+//        Application bad = new Application(1054, null, service1);
+//        System.out.println(bad.getInfo());
     }
 }
