@@ -5,46 +5,46 @@ public class Service {
     private int durationDays;
     private double fee;
 
-    public Service(String name, int durationDays, double fee){
+    public Service(String name, int durationDays, double fee) {
         setName(name);
         setDurationDays(durationDays);
         setFee(fee);
     }
 
-    private void setName(String name) {
-        if (name.isBlank() || name.isEmpty()){
+    public void setName(String name) {
+        if (name == null || name.isBlank()) {
             throw new IllegalArgumentException("Название не должно быть пустым");
         }
         this.name = name;
     }
 
-    private void setDurationDays(int durationDays) {
+    public void setDurationDays(int durationDays) {
         if (durationDays <= 0) {
             throw new IllegalArgumentException("Срок должен быть больше нуля");
         }
         this.durationDays = durationDays;
     }
 
-    private void setFee(double fee) {
+    public void setFee(double fee) {
         if (fee < 0) {
             throw new IllegalArgumentException("Госпошлина не должна быть меньше нуля");
         }
         this.fee = fee;
     }
 
-    private String getName () {
+    public String getName() {
         return name;
     }
 
-    private int getDurationDays () {
+    public int getDurationDays() {
         return durationDays;
     }
 
-    private double getFee () {
+    public double getFee() {
         return fee;
     }
 
     public String getInfo() {
-        return name + ": " + durationDays + " дн. , пошлина " + fee;
+        return name + ": " + durationDays + " дн., пошлина " + String.format("%.2f", fee);
     }
 }
