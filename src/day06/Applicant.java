@@ -11,11 +11,6 @@ public class Applicant {
         setPhone(phone);
     }
 
-    public String getInfo() {
-        String data = fullName + ", " + "ИНН " + inn + ", " + "тел. " + phone;
-        return data;
-    }
-
     public String getFullName() {
         return fullName;
     }
@@ -52,5 +47,9 @@ public class Applicant {
             throw new IllegalArgumentException("Телефон должен быть в формате +992XXXXXXXXX");
         }
         this.phone = phone;
+    }
+
+    public String getInfo() {
+        return fullName + ", " + "ИНН " + inn + ", " + "тел. " + phone;
     }
 }
