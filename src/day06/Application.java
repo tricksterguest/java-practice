@@ -5,7 +5,6 @@ public class Application {
     private Applicant applicant;
     private Service service;
     private String status = "NEW";
-
     public Application (long id, Applicant applicant, Service service){
         setId(id);
         setApplicant(applicant);
